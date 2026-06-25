@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topo Quiz</title>
+    <link rel="stylesheet" href="topo.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <div id="naamGebruiker" class="naam-container"></div>
+        <h1>Topografie</h1>
+        <div id="question">1. Wat is de hoofdstad van Nederland?</div>
+        <div class="antwoord-knoppen">
+            <button id="antwoordA">Amsterdam</button>
+            <button id="antwoordB">Parijs</button>
+            <button id="antwoordC">Berlijn</button>
+            <button id="antwoordD">Rome</button>
+        </div>
+        <div id="feedback"></div>
+        <div class="controls">
+            <button id="fiftyFifty">50/50</button>
+            <button id="volgendeKnop">Volgende Vraag →</button>
+        </div>
+        <div class="score-balk">
+            <div class="score">Score: 0</div>
+        </div>
+        <div class="footer">
+            <div class="copyright">©Topografie</div>
+            <div>quiz</div>
+        </div>
+        
+        <button onclick="window.location.href='../index.html'" class="back-button">Home</button>
+    </div>
+
+    <script src="topo.js"></script>
+</body>
+</html>
